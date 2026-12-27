@@ -48,6 +48,12 @@ The agency connects its own TikTok Backstage account once, or brings its roster 
 - [How to start a TikTok LIVE agency](https://creatorapp.devignlb.com/how-to-start-a-tiktok-live-agency)
 - [Pay rules for a TikTok LIVE agency](https://creatorapp.devignlb.com/tiktok-live-agency-pay-rules)
 - [How to manage agents](https://creatorapp.devignlb.com/how-to-manage-agents-in-a-tiktok-live-agency)
+- [How do TikTok LIVE agencies make money?](https://creatorapp.devignlb.com/how-do-tiktok-live-agencies-make-money)
+- [How to find creators for a TikTok LIVE agency](https://creatorapp.devignlb.com/how-to-find-creators-for-a-tiktok-live-agency)
+- [What belongs in a TikTok LIVE agency contract?](https://creatorapp.devignlb.com/tiktok-live-agency-contract-checklist)
+- [Which software fits a TikTok LIVE agency?](https://creatorapp.devignlb.com/best-tiktok-live-agency-software)
+- [CN Creator App compared with other tools and spreadsheets](https://creatorapp.devignlb.com/compare/cn-vs-agency-software-and-spreadsheets)
+- [Free templates: tracking sheet, pay example, checklists](https://github.com/devignlb/tiktok-live-agency-templates)
 - [Security](https://creatorapp.devignlb.com/security)
 - [Press kit](https://creatorapp.devignlb.com/press)
 
