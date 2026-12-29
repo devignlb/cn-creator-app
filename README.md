@@ -4,7 +4,7 @@
 
 CN Creator App (formerly Devign Agency Suite) is a management app for TikTok LIVE agencies, also called creator networks. It is made for agency owners, their agents and their creators.
 
-[Website](https://creatorapp.devignlb.com) | [App Store](https://apps.apple.com/app/id6797711295) | [Google Play](https://play.google.com/store/apps/details?id=com.devignlb.creatorplatform) | [Tutorials](https://creatorapp.devignlb.com/tutorials) | [Plans](https://creatorapp.devignlb.com/which-plan-fits-your-agency)
+[Website](https://creatorapp.devignlb.com) | [App Store](https://creatorapp.devignlb.com/go/appstore?utm_source=github&utm_medium=readme&utm_campaign=github-readme) | [Google Play](https://creatorapp.devignlb.com/go/googleplay?utm_source=github&utm_medium=readme&utm_campaign=github-readme) | [Tutorials](https://creatorapp.devignlb.com/tutorials) | [Plans](https://creatorapp.devignlb.com/which-plan-fits-your-agency)
 
 ![The admin panel on a computer: the agency's monthly goal, creators on their way to it, and Tuna's suggestions](images/admin-panel.webp)
 
